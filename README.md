@@ -1,16 +1,20 @@
 # First Docker Image - Node.js
 
-Proyecto para crear una imagen Docker que ejecute una app Node.js.
+Servidor con "Hello, Docker!".
 
-## Contenido
-- `app.js` - servidor HTTP que responde "Hello, Docker!"
-- `Dockerfile` - especificación para construir la imagen
-- `screenshots/` - evidencia solicitada
+## Cómo ejecutar localmente
+1. `node app.js` → abrir http://localhost:3000
 
-## Instrucciones rápidas
+## Docker
 1. Build: `docker build -t first-docker-app .`
-2. Run: `docker run -d -p 3000:3000 --name first-docker-container first-docker-app`
-3. Abrir: http://localhost:3000 → debe mostrar `Hello, Docker!`
+2. Run: `docker run -d --name first-docker-container -p 3000:3000 first-docker-app`
+3. Ver: http://localhost:3000
 
-## Link al repo
-https://github.com/<TU_GITHUB_USUARIO>/first-docker-image
+## Evidencias
+-captura.png
+-captura2.png
+-captura3.png
+-captura4.png
+-captura5.png
+-captura6.png
+-captura7.png
